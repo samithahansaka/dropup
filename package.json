@@ -1,0 +1,205 @@
+{
+  "name": "@samithahansaka/dropup",
+  "version": "0.1.0",
+  "description": "Lightweight, headless React file upload library with progress tracking, chunked uploads, and cloud storage support",
+  "author": "Samitha Hansaka <samithahansaka@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/samithahansaka/dropup#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samithahansaka/dropup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samithahansaka/dropup/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/samithahansaka"
+  },
+  "keywords": [
+    "react",
+    "file-upload",
+    "upload",
+    "drag-drop",
+    "dropzone",
+    "headless",
+    "hooks",
+    "tus",
+    "resumable",
+    "chunked-upload",
+    "multipart",
+    "s3",
+    "gcs",
+    "azure",
+    "cloud-storage",
+    "presigned-url",
+    "image-compression",
+    "progress",
+    "typescript",
+    "react-native"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./tus": {
+      "import": {
+        "types": "./dist/tus/index.d.ts",
+        "default": "./dist/tus/index.js"
+      },
+      "require": {
+        "types": "./dist/tus/index.d.cts",
+        "default": "./dist/tus/index.cjs"
+      }
+    },
+    "./image": {
+      "import": {
+        "types": "./dist/image/index.d.ts",
+        "default": "./dist/image/index.js"
+      },
+      "require": {
+        "types": "./dist/image/index.d.cts",
+        "default": "./dist/image/index.cjs"
+      }
+    },
+    "./cloud": {
+      "import": {
+        "types": "./dist/cloud/index.d.ts",
+        "default": "./dist/cloud/index.js"
+      },
+      "require": {
+        "types": "./dist/cloud/index.d.cts",
+        "default": "./dist/cloud/index.cjs"
+      }
+    },
+    "./cloud/s3": {
+      "import": {
+        "types": "./dist/cloud/s3.d.ts",
+        "default": "./dist/cloud/s3.js"
+      },
+      "require": {
+        "types": "./dist/cloud/s3.d.cts",
+        "default": "./dist/cloud/s3.cjs"
+      }
+    },
+    "./cloud/gcs": {
+      "import": {
+        "types": "./dist/cloud/gcs.d.ts",
+        "default": "./dist/cloud/gcs.js"
+      },
+      "require": {
+        "types": "./dist/cloud/gcs.d.cts",
+        "default": "./dist/cloud/gcs.cjs"
+      }
+    },
+    "./cloud/azure": {
+      "import": {
+        "types": "./dist/cloud/azure.d.ts",
+        "default": "./dist/cloud/azure.js"
+      },
+      "require": {
+        "types": "./dist/cloud/azure.d.cts",
+        "default": "./dist/cloud/azure.cjs"
+      }
+    },
+    "./native": {
+      "import": {
+        "types": "./dist/native/index.d.ts",
+        "default": "./dist/native/index.js"
+      },
+      "require": {
+        "types": "./dist/native/index.d.cts",
+        "default": "./dist/native/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src core hooks",
+    "lint:fix": "eslint src core hooks --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,md}\"",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "size": "size-limit",
+    "analyze": "size-limit --why",
+    "prepare": "husky || true"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native": {
+      "optional": true
+    },
+    "tus-js-client": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@size-limit/preset-small-lib": "^11.1.6",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "happy-dom": "^20.0.11",
+    "husky": "^9.1.7",
+    "prettier": "^3.4.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "size-limit": "^11.1.6",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.1",
+    "vitest": "^4.0.16"
+  },
+  "size-limit": [
+    {
+      "path": "dist/index.js",
+      "limit": "25 KB"
+    },
+    {
+      "path": "dist/tus/index.js",
+      "limit": "3 KB"
+    },
+    {
+      "path": "dist/image/index.js",
+      "limit": "6 KB"
+    },
+    {
+      "path": "dist/cloud/s3.js",
+      "limit": "2 KB"
+    },
+    {
+      "path": "dist/native/index.js",
+      "limit": "20 KB"
+    }
+  ]
+}
