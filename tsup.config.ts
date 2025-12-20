@@ -14,10 +14,8 @@ export default defineConfig([
     minify: true,
     treeshake: true,
     external: ['react', 'react-dom', 'react-native'],
-    esbuildOptions(options) {
-      options.banner = {
-        js: '"use client";',
-      }
+    banner: {
+      js: '"use client";',
     },
   },
   // tus module

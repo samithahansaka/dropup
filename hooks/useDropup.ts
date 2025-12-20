@@ -484,7 +484,10 @@ export function useDropup(options: UseDropupOptions = {}): UseDropupReturn {
         processFiles(files)
       }
       // Reset input so same file can be selected again
-      e.target.value = ''
+      // Use inputRef instead of e.target to avoid readonly issues in some environments
+      if (inputRef.current) {
+        inputRef.current.value = ''
+      }
     },
     [processFiles]
   )
