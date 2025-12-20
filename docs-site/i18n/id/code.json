@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "Terjadi kesalahan",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "Arsip",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Arsip",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Kembali ke atas",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navigasi daftar posting blog",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Entri lebih baru",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Entri lebih lama",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navigasi posting blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Posting lebih baru",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Posting lebih lama",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Lihat semua tag",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "Mode sistem",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "Mode terang",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "Mode gelap",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Alihkan mode gelap (saat ini {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Navigasi breadcrumb",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} item",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Halaman dokumentasi",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Sebelumnya",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Selanjutnya",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} dokumen",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} dengan tag \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Ini adalah dokumentasi untuk {siteTitle} versi {versionLabel} yang belum dirilis.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Ini adalah dokumentasi untuk {siteTitle} versi {versionLabel} yang tidak lagi dikelola",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Untuk dokumentasi terbaru, lihat {latestVersionLink} ({versionLabel})",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versi terbaru",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versi: {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "Edit halaman ini",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "pada {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "oleh {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Terakhir diperbarui {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Tautan langsung ke {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "Halaman tidak ditemukan",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versi lain",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tag:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Tutup",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "Perhatian",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "Bahaya",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "Info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "Catatan",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "Tip",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "Peringatan",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navigasi posting blog terbaru",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Perluas kategori sidebar '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Ciutkan kategori sidebar '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(terbuka di jendela baru)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navigasi utama",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "Kami tidak dapat menemukan apa yang Anda cari",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Silakan hubungi pemilik situs yang menautkan Anda ke URL asli dan beri tahu mereka bahwa tautan mereka rusak",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Bahasa lain",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Di halaman ini",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Baca {readingTime} menit",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Baca selengkapnya",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Baca selengkapnya tentang {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Halaman Beranda",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Ciutkan sidebar",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Ciutkan sidebar",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Sidebar dokumentasi",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Salin",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Tersalin",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Salin kode ke clipboard",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alihkan pembungkus kata",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Tutup sidebar navigasi",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Kembali ke menu utama",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alihkan sidebar navigasi",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Perluas dropdown navbar",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Ciutkan dropdown navbar",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Perluas sidebar",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Perluas sidebar",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} posting",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} dengan tag \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Daftar Penulis",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Lihat semua penulis",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Belum ada posting dari penulis ini.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Halaman tidak terdaftar",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Halaman ini tidak terdaftar. Mesin pencari tidak akan mengindeksnya, dan hanya pengguna yang memiliki tautan langsung yang dapat mengaksesnya.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Halaman draf",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Halaman ini adalah draf. Hanya akan terlihat di lingkungan pengembangan dan tidak akan disertakan dalam build produksi.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Coba lagi",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Lewati ke konten utama",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tag",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "Pustaka React yang ringan dan headless untuk pengunggahan file",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "Mulai Sekarang",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "Demo Langsung",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "Mulai Cepat",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "1. Instalasi",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "2. Penggunaan",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "Ringan",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "Paket inti kurang dari 10KB yang di-gzip. Tree-shakeable untuk ukuran optimal.",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "Ditulis dalam TypeScript dengan definisi tipe yang komprehensif.",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "Tanpa Dependensi",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "Tanpa dependensi runtime. Hanya memerlukan React sebagai peer dependency.",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "Fitur",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "Desain Headless",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "Tidak ada komponen UI bawaan. Anda memiliki kontrol penuh atas tampilan dan nuansa. Bangun pengalaman pengunggahan persis seperti yang Anda inginkan.",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "Seret & Lepas",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "Pemilihan file intuitif dengan seret dan lepas dengan umpan balik visual untuk tipe file yang valid dan tidak valid saat diseret.",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "Progres Pengunggahan",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "Lacak progres real-time untuk file individual dan progres pengunggahan keseluruhan. Bangun indikator progres yang indah.",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "Validasi File",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "Validasi bawaan untuk tipe file, ukuran, dan dimensi. Tambahkan aturan validasi kustom untuk kebutuhan khusus Anda.",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "Penyimpanan Cloud",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "Unggah langsung ke S3, Google Cloud Storage, Azure Blob, dan lainnya menggunakan URL yang sudah ditandatangani. Tidak perlu proxy server.",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "Pengunggahan Chunked",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "Pecah file besar menjadi chunk untuk pengunggahan yang andal. Dukungan untuk pengunggahan yang dapat dilanjutkan dengan protokol tus.",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "Pemrosesan Gambar",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "Kompres, ubah ukuran, dan potong gambar sebelum diunggah. Perbaiki masalah orientasi EXIF secara otomatis.",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "Bekerja di React Native dengan adapter native. API yang sama untuk aplikasi web dan mobile.",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "Aman untuk SSR",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "Bekerja mulus dengan Next.js, Remix, dan framework SSR lainnya. Tidak ada masalah hidrasi.",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "Pengunggahan File React Headless",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "Hook React yang ringan dan headless untuk pengunggahan file dengan seret dan lepas, pelacakan progres, pengunggahan chunked, dan dukungan penyimpanan cloud.",
+    "description": "The meta description for the homepage"
+  }
+}

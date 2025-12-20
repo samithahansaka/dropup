@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "Ocorreu um erro",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "Arquivo",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Arquivo",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Voltar ao topo",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegação da lista de postagens do blog",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Postagens mais recentes",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Postagens mais antigas",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navegação de postagens do blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Postagem mais recente",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Postagem mais antiga",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas as tags",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "Modo do sistema",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "Modo claro",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "Modo escuro",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Alternar entre modo escuro e claro (atualmente {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Navegação breadcrumbs",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} itens",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Página de documentação",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Próximo",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} documento|{count} documentos",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} com a tag \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta é a documentação da versão {versionLabel} do {siteTitle} que ainda não foi lançada.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta é a documentação da versão {versionLabel} do {siteTitle} que não é mais mantida.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para documentação atualizada, consulte {latestVersionLink} ({versionLabel})",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versão mais recente",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versão: {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "em {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "por {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última atualização {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Link direto para {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "Página não encontrada",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versões",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fechar",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "cuidado",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "perigo",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "informação",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "nota",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "dica",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "aviso",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegação de postagens recentes do blog",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir categoria '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Recolher categoria '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre em uma nova janela)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "Não foi possível encontrar o que você está procurando.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Entre em contato com o proprietário do site que lhe direcionou para o URL original e informe-o que o link está quebrado.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Idiomas",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Nesta página",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} min de leitura",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Leia mais",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Leia mais sobre {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página inicial",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Recolher barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Recolher barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barra lateral de documentação",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código para a área de transferência",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar quebra de linha",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fechar barra de navegação",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Voltar ao menu principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar barra de navegação",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir menu suspenso da barra de navegação",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Recolher menu suspenso da barra de navegação",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} postagem|{count} postagens",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} com a tag \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos os autores",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Nenhuma postagem deste autor ainda.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página não listada",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página não está listada. Os mecanismos de busca não a indexarão e somente usuários com o link direto podem acessá-la.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página de rascunho",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página é um rascunho. Ela só aparecerá no ambiente de desenvolvimento e não será incluída na versão de produção.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Tente novamente",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Pular para o conteúdo principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "Biblioteca React leve e headless para upload de arquivos",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "Começar",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "Demo ao Vivo",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "Início Rápido",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "1. Instalar",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "2. Usar",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "Leve",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "Pacote core com menos de 10KB minificado. Tree-shakeable para tamanho otimizado.",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "Escrito em TypeScript com definições de tipos abrangentes.",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "Zero Dependências",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "Nenhuma dependência de runtime. Requer apenas React como dependência de pares.",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "Recursos",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "Design Headless",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "Sem componentes de UI embutidos. Você tem controle total sobre a aparência. Crie exatamente a experiência de upload que você deseja.",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "Arrastar e Soltar",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "Seleção de arquivos intuitiva por arrastar e soltar com feedback visual para tipos de arquivo válidos e inválidos durante o arrasto.",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "Progresso de Upload",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "Acompanhe o progresso em tempo real de arquivos individuais e o progresso geral do upload. Crie belos indicadores de progresso.",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "Validação de Arquivos",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "Validação integrada de tipos de arquivo, tamanhos e dimensões. Adicione regras de validação personalizadas para suas necessidades específicas.",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "Armazenamento em Nuvem",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "Faça upload diretamente para S3, Google Cloud Storage, Azure Blob e mais usando URLs pré-assinadas. Sem necessidade de servidor proxy.",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "Uploads em Partes",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "Divida arquivos grandes em partes para upload confiável. Suporte para uploads retomáveis com o protocolo tus.",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "Processamento de Imagens",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "Comprima, redimensione e recorte imagens antes do upload. Corrija problemas de orientação EXIF automaticamente.",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "Funciona no React Native com o adaptador nativo. Mesma API para aplicações web e mobile.",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "Seguro para SSR",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "Funciona perfeitamente com Next.js, Remix e outros frameworks SSR. Sem problemas de hidratação.",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "Upload de Arquivos React Headless",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "Hook React leve e headless para upload de arquivos com arrastar e soltar, rastreamento de progresso, uploads em partes e suporte a armazenamento em nuvem.",
+    "description": "The meta description for the homepage"
+  }
+}

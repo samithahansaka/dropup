@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "ເກີດຄວາມຜິດພາດ",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "ຄັງເກັບ",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "ຄັງເກັບ",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "ກັບຄືນໄປດ້ານເທິງ",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ການນຳທາງລາຍການບົດຄວາມ",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "ບົດຄວາມໃໝ່ກວ່າ",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "ບົດຄວາມເກົ່າກວ່າ",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ການນຳທາງບົດຄວາມ",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "ບົດຄວາມໃໝ່ກວ່າ",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "ບົດຄວາມເກົ່າກວ່າ",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "ເບິ່ງແທັກທັງໝົດ",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "ໂໝດລະບົບ",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ໂໝດສະຫວ່າງ",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ໂໝດມືດ",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ສະຫຼັບໂໝດມືດ (ປັດຈຸບັນ {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "ການນຳທາງເສັ້ນທາງ",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} ລາຍການ",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ໜ້າເອກະສານ",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "ກ່ອນໜ້າ",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "ຕໍ່ໄປ",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} ເອກະສານ",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} ມີແທັກ \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "ນີ້ແມ່ນເອກະສານສຳລັບ {siteTitle} ເວີຊັນ {versionLabel} ທີ່ຍັງບໍ່ທັນປ່ອຍອອກມາ.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "ນີ້ແມ່ນເອກະສານສຳລັບ {siteTitle} ເວີຊັນ {versionLabel} ທີ່ບໍ່ໄດ້ຮັບການສະໜັບສະໜູນອີກຕໍ່ໄປ",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "ສຳລັບເອກະສານຫຼ້າສຸດ, ກະລຸນາເບິ່ງທີ່ {latestVersionLink} ({versionLabel})",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "ເວີຊັນຫຼ້າສຸດ",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ເວີຊັນ: {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "ແກ້ໄຂໜ້ານີ້",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "ເມື່ອວັນທີ່ {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "ໂດຍ {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "ອັບເດດຫຼ້າສຸດ {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "ລິ້ງກົງໄປຫາ {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "ບໍ່ພົບໜ້າ",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ເວີຊັນອື່ນໆ",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ແທັກ:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "ປິດ",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "ຂໍ້ແນະນຳ",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "ອັນຕະລາຍ",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "ຂໍ້ມູນ",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "ໝາຍເຫດ",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "ຄຳແນະນຳ",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "ການເຕືອນ",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "ການນຳທາງບົດຄວາມຫຼ້າສຸດ",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "ຂະຫຍາຍໝວດໝູ່ '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "ຫຍໍ້ໝວດໝູ່ '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(ເປີດໃນໜ້າຕ່າງໃໝ່)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "ການນຳທາງ",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "ພວກເຮົາບໍ່ສາມາດຊອກຫາສິ່ງທີ່ທ່ານຊອກຫາໄດ້",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "ກະລຸນາຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊທ໌ທີ່ໄດ້ນຳພາທ່ານມາຫາລິ້ງນີ້ເພື່ອແຈ້ງໃຫ້ເຂົາຮູ້ວ່າລິ້ງເສຍຫາຍ",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "ພາສາອື່ນໆ",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "ໃນໜ້ານີ້",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "ອ່ານ {readingTime} ນາທີ",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "ອ່ານຕື່ມ",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "ອ່ານຕື່ມກ່ຽວກັບ {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ໜ້າຫຼັກ",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "ເຊື່ອງແຖບດ້ານຂ້າງ",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "ເຊື່ອງແຖບດ້ານຂ້າງ",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "แຖບດ້ານຂ້າງເອກະສານ",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "ຄັດລອກ",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "ຄັດລອກແລ້ວ",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "ຄັດລອກໂຄດໄປຫາ clipboard",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "ສະຫຼັບການຫໍ່ຂໍ້ຄວາມ",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "ປິດແຖບນຳທາງ",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← ກັບຄືນໄປເມນູຫຼັກ",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "ເປີດແຖບນຳທາງ",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ຂະຫຍາຍເມນູແບບເລື່ອນລົງ",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ຫຍໍ້ເມນູແບບເລື່ອນລົງ",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "ສະແດງແຖບດ້ານຂ້າງ",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "ສະແດງແຖບດ້ານຂ້າງ",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} ບົດຄວາມ",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} ມີແທັກ \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "ລາຍຊື່ຜູ້ຂຽນ",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "ເບິ່ງຜູ້ຂຽນທັງໝົດ",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "ຍັງບໍ່ມີບົດຄວາມສຳລັບຜູ້ຂຽນນີ້.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "ໜ້າທີ່ບໍ່ໄດ້ລະບຸໄວ້",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "ໜ້ານີ້ບໍ່ໄດ້ລະບຸໄວ້. ເຄື່ອງມືຄົ້ນຫາຈະບໍ່ສາມາດຊອກຫາໄດ້, ແລະມີພຽງແຕ່ຜູ້ໃຊ້ທີ່ມີລິ້ງກົງເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງໄດ້.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ໜ້າຮ່າງ",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "ໜ້ານີ້ແມ່ນຮ່າງ. ມັນຈະສະແດງພຽງແຕ່ໃນສະພາບແວດລ້ອມການພັດທະນາ ແລະຈະບໍ່ຖືກລວມເຂົ້າໃນການສ້າງເວີຊັນທີ່ຜະລິດ.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "ລອງອີກຄັ້ງ",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "ຂ້າມໄປຫາເນື້ອຫາຫຼັກ",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ແທັກ",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "ໄລບຣາຣີ React ທີ່ມີນ້ຳໜັກເບົາ ແລະບໍ່ມີສ່ວນຕິດຕໍ່ຜູ້ໃຊ້ສຳເລັດຮູບ ສຳລັບການອັບໂຫຼດໄຟລ໌",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "ເລີ່ມຕົ້ນ",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "ສາທິດສົດ",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "ເລີ່ມຕົ້ນໄວ",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "1. ການຕິດຕັ້ງ",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "2. ການນຳໃຊ້",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "ນ້ຳໜັກເບົາ",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "ແພັກເກດຫຼັກມີນ້ຳໜັກຕ່ຳກວ່າ 10KB ເມື່ອບີບອັດ. ສາມາດແບ່ງແຍກໄດ້ເພື່ອຂະໜາດທີ່ດີທີ່ສຸດ.",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "ຂຽນດ້ວຍ TypeScript ພ້ອມຄຳນິຍາມປະເພດທີ່ສົມບູນ.",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "ບໍ່ມີການອີງອາໄສ",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "ບໍ່ມີການອີງອາໄສໃນເວລາແລ່ນ. ຕ້ອງການພຽງແຕ່ React ເປັນການອີງອາໄສແບບ peer ເທົ່ານັ້ນ.",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "ຄຸນສົມບັດ",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "ການອອກແບບແບບບໍ່ມີສ່ວນຕິດຕໍ່ຜູ້ໃຊ້",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "ບໍ່ມີອົງປະກອບສ່ວນຕິດຕໍ່ຜູ້ໃຊ້ທີ່ກຳນົດໄວ້ແລ້ວ. ທ່ານມີການຄວບຄຸມລັກສະນະ ແລະຄວາມຮູ້ສຶກຢ່າງສົມບູນ. ສ້າງປະສົບການການອັບໂຫຼດທີ່ທ່ານຕ້ອງການຢ່າງແທ້ຈິງ.",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "ລາກ ແລະວາງ",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "ການເລືອກໄຟລ໌ທີ່ໃຊ້ງ່າຍດ້ວຍການລາກ ແລະວາງ ພ້ອມຄຳຕິຊົມທາງສາຍຕາສຳລັບປະເພດໄຟລ໌ທີ່ຖືກຕ້ອງ ແລະບໍ່ຖືກຕ້ອງໃນລະຫວ່າງການລາກ.",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "ສະຖານະການອັບໂຫຼດ",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "ຕິດຕາມຄວາມຄືບໜ້າແບບເວລາຈິງສຳລັບໄຟລ໌ແຕ່ລະອັນ ແລະຄວາມຄືບໜ້າໂດຍລວມຂອງການອັບໂຫຼດ. ສ້າງຕົວຊີ້ວັດສະຖານະທີ່ສວຍງາມ.",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "ການກວດສອບໄຟລ໌",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "ການກວດສອບປະເພດໄຟລ໌, ຂະໜາດ, ແລະຂະໜາດພາບທີ່ມີຢູ່ແລ້ວ. ເພີ່ມກົດລະບຽບການກວດສອບທີ່ກຳນົດເອງສຳລັບຄວາມຕ້ອງການສະເພາະຂອງທ່ານ.",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "ການເກັບຂໍ້ມູນຄລາວ",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "อັບໂຫຼດໂດຍກົງໄປຫາ S3, Google Cloud Storage, Azure Blob ແລະອື່ນໆ ດ້ວຍ URL ທີ່ລົງນາມລ່ວງໜ້າ. ບໍ່ຈຳເປັນຕ້ອງມີພຣັອກຊີຂອງເຊີບເວີ.",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "ການອັບໂຫຼດແບບແບ່ງສ່ວນ",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "ແບ່ງໄຟລ໌ຂະໜາດໃຫຍ່ອອກເປັນສ່ວນໆເພື່ອການອັບໂຫຼດທີ່ເຊື່ອຖືໄດ້. ສະໜັບສະໜູນການອັບໂຫຼດທີ່ສາມາດສືບຕໍ່ໄດ້ດ້ວຍໂປຣໂຕຄອນ tus.",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "ການປຸງແຕ່ງຮູບພາບ",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "ບີບອັດ, ປັບຂະໜາດ, ແລະຕັດຮູບພາບກ່ອນການອັບໂຫຼດ. ແກ້ໄຂບັນຫາທິດທາງ EXIF ໂດຍອັດຕະໂນມັດ.",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "ເຮັດວຽກໃນ React Native ດ້ວຍອະແດັບເຕີ native. API ດຽວກັນສຳລັບແອັບເວັບ ແລະມືຖື.",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "ປອດໄພກັບ SSR",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "ເຮັດວຽກຢ່າງລຽບງ່າຍກັບ Next.js, Remix ແລະເຟຣມເວີກ SSR ອື່ນໆ. ບໍ່ມີບັນຫາກ່ຽວກັບການ hydration.",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "ການອັບໂຫຼດໄຟລ໌ React ແບບບໍ່ມີສ່ວນຕິດຕໍ່ຜູ້ໃຊ້",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "ຮຸກ React ທີ່ມີນ້ຳໜັກເບົາ ແລະບໍ່ມີສ່ວນຕິດຕໍ່ຜູ້ໃຊ້ສຳເລັດຮູບ ສຳລັບການອັບໂຫຼດໄຟລ໌ ພ້ອມການລາກ ແລະວາງ, ການຕິດຕາມຄວາມຄືບໜ້າ, ການອັບໂຫຼດແບບແບ່ງສ່ວນ, ແລະການສະໜັບສະໜູນການເກັບຂໍ້ມູນຄລາວ.",
+    "description": "The meta description for the homepage"
+  }
+}

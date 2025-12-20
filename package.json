@@ -1,6 +1,6 @@
 {
   "name": "@samithahansaka/dropup",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Lightweight, headless React file upload library with progress tracking, chunked uploads, and cloud storage support",
   "author": "Samitha Hansaka <samithahansaka@gmail.com>",
   "license": "MIT",

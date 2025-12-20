@@ -1,0 +1,468 @@
+---
+sidebar_position: 5
+title: Custom Validation
+description: Advanced file validation techniques
+---
+
+# Custom Validation
+
+Create sophisticated validation rules for your uploads.
+
+## Basic Custom Rules
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+
+function CustomValidationUploader() {
+  const { files, getDropProps, getInputProps } = useDropup({
+    customRules: [
+      // Rule 1: Check filename
+      (file) => {
+        if (file.name.includes(' ')) {
+          return 'Filenames cannot contain spaces';
+        }
+        return true;
+      },
+
+      // Rule 2: Check extension
+      (file) => {
+        const ext = file.name.split('.').pop()?.toLowerCase();
+        const blocked = ['exe', 'bat', 'cmd', 'sh'];
+        if (ext && blocked.includes(ext)) {
+          return 'Executable files are not allowed';
+        }
+        return true;
+      },
+    ],
+
+    onValidationError: (errors) => {
+      errors.forEach(({ file, errors }) => {
+        alert(`${file.name}:\n${errors.join('\n')}`);
+      });
+    },
+  });
+
+  return (
+    <div {...getDropProps()} style={styles.dropzone}>
+      <input {...getInputProps()} />
+      <p>Drop files here (no spaces in names, no executables)</p>
+    </div>
+  );
+}
+```
+
+## Async Validation
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+
+function AsyncValidationUploader() {
+  const { files, getDropProps, getInputProps } = useDropup({
+    customRules: [
+      // Check for duplicate on server
+      async (file) => {
+        const hash = await calculateHash(file);
+        const response = await fetch('/api/check-duplicate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ hash, filename: file.name }),
+        });
+        const { exists } = await response.json();
+
+        if (exists) {
+          return 'This file has already been uploaded';
+        }
+        return true;
+      },
+
+      // Validate file content
+      async (file) => {
+        if (file.type === 'application/json') {
+          const text = await file.text();
+          try {
+            JSON.parse(text);
+            return true;
+          } catch {
+            return 'Invalid JSON file';
+          }
+        }
+        return true;
+      },
+    ],
+  });
+
+  return (
+    <div {...getDropProps()} style={styles.dropzone}>
+      <input {...getInputProps()} />
+      <p>Drop files here (validated against server)</p>
+    </div>
+  );
+}
+
+// Helper function to calculate file hash
+async function calculateHash(file: File): Promise<string> {
+  const buffer = await file.arrayBuffer();
+  const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
+```
+
+## Image Content Validation
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+
+function ImageContentValidator() {
+  const { files, getDropProps, getInputProps } = useDropup({
+    accept: 'image/*',
+
+    customRules: [
+      // Check actual image dimensions
+      async (file) => {
+        if (!file.type.startsWith('image/')) return true;
+
+        const dimensions = await getImageDimensions(file);
+
+        if (dimensions.width < 200 || dimensions.height < 200) {
+          return 'Image must be at least 200x200 pixels';
+        }
+
+        if (dimensions.width > 4000 || dimensions.height > 4000) {
+          return 'Image cannot exceed 4000x4000 pixels';
+        }
+
+        return true;
+      },
+
+      // Check aspect ratio
+      async (file) => {
+        if (!file.type.startsWith('image/')) return true;
+
+        const { width, height } = await getImageDimensions(file);
+        const ratio = width / height;
+
+        // Require roughly square images (0.8 to 1.2 ratio)
+        if (ratio < 0.8 || ratio > 1.2) {
+          return 'Image must be roughly square (aspect ratio 0.8-1.2)';
+        }
+
+        return true;
+      },
+    ],
+  });
+
+  return (
+    <div {...getDropProps()} style={styles.dropzone}>
+      <input {...getInputProps()} />
+      <p>Drop square images (min 200px, max 4000px)</p>
+
+      <div style={styles.gallery}>
+        {files.map(file => (
+          <img
+            key={file.id}
+            src={file.preview}
+            alt=""
+            style={styles.preview}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// Helper to get image dimensions
+function getImageDimensions(file: File): Promise<{ width: number; height: number }> {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      resolve({ width: img.width, height: img.height });
+      URL.revokeObjectURL(img.src);
+    };
+    img.onerror = reject;
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+const styles = {
+  dropzone: {
+    border: '2px dashed #ccc',
+    borderRadius: 8,
+    padding: 40,
+    textAlign: 'center' as const,
+  },
+  gallery: {
+    display: 'flex',
+    gap: 8,
+    marginTop: 16,
+    justifyContent: 'center',
+  },
+  preview: {
+    width: 80,
+    height: 80,
+    objectFit: 'cover' as const,
+    borderRadius: 4,
+  },
+};
+```
+
+## Validation with Dependencies
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+import { useState } from 'react';
+
+function ConditionalValidation() {
+  const [category, setCategory] = useState('image');
+
+  const { files, getDropProps, getInputProps } = useDropup({
+    // Dynamic accept based on category
+    accept: category === 'image'
+      ? 'image/*'
+      : category === 'document'
+      ? '.pdf,.doc,.docx'
+      : '*/*',
+
+    customRules: [
+      (file) => {
+        // Category-specific validation
+        if (category === 'image') {
+          if (!file.type.startsWith('image/')) {
+            return 'Please upload an image file';
+          }
+          if (file.size > 5 * 1024 * 1024) {
+            return 'Images must be under 5MB';
+          }
+        }
+
+        if (category === 'document') {
+          if (file.size > 10 * 1024 * 1024) {
+            return 'Documents must be under 10MB';
+          }
+        }
+
+        return true;
+      },
+    ],
+  });
+
+  return (
+    <div>
+      <div style={{ marginBottom: 20 }}>
+        <label>
+          <input
+            type="radio"
+            value="image"
+            checked={category === 'image'}
+            onChange={() => setCategory('image')}
+          />
+          Images (max 5MB)
+        </label>
+        <label style={{ marginLeft: 20 }}>
+          <input
+            type="radio"
+            value="document"
+            checked={category === 'document'}
+            onChange={() => setCategory('document')}
+          />
+          Documents (max 10MB)
+        </label>
+      </div>
+
+      <div {...getDropProps()} style={styles.dropzone}>
+        <input {...getInputProps()} />
+        <p>
+          Drop {category === 'image' ? 'images' : 'documents'} here
+        </p>
+      </div>
+    </div>
+  );
+}
+```
+
+## Virus/Malware Scanning
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+
+function MalwareScanUploader() {
+  const { files, state, actions, getDropProps, getInputProps } = useDropup({
+    customRules: [
+      // Scan file with external service
+      async (file) => {
+        // Upload to virus scanning service
+        const formData = new FormData();
+        formData.append('file', file);
+
+        try {
+          const response = await fetch('/api/scan', {
+            method: 'POST',
+            body: formData,
+          });
+
+          const { safe, threat } = await response.json();
+
+          if (!safe) {
+            return `Malware detected: ${threat}`;
+          }
+
+          return true;
+        } catch (error) {
+          return 'Could not scan file. Please try again.';
+        }
+      },
+    ],
+
+    onValidationError: (errors) => {
+      errors.forEach(({ file, errors }) => {
+        console.error(`${file.name} rejected:`, errors);
+      });
+    },
+  });
+
+  return (
+    <div {...getDropProps()} style={styles.dropzone}>
+      <input {...getInputProps()} />
+      <p>Files are scanned for malware before upload</p>
+    </div>
+  );
+}
+```
+
+## Pre-built Validation Rules
+
+```tsx
+import { useDropup, commonRules } from '@samithahansaka/dropup';
+
+function PrebuiltRulesUploader() {
+  const { files, getDropProps, getInputProps } = useDropup({
+    customRules: [
+      // Built-in rules
+      commonRules.noExecutables,        // Block .exe, .bat, etc.
+      commonRules.noHiddenFiles,        // Block files starting with .
+      commonRules.maxFilenameLength(50), // Max 50 chars
+      commonRules.allowedExtensions(['.jpg', '.png', '.pdf']),
+
+      // Combine with custom rules
+      (file) => {
+        if (file.name.toLowerCase().includes('temp')) {
+          return 'Temporary files are not allowed';
+        }
+        return true;
+      },
+    ],
+  });
+
+  return (
+    <div {...getDropProps()} style={styles.dropzone}>
+      <input {...getInputProps()} />
+      <p>Strict file validation enabled</p>
+    </div>
+  );
+}
+```
+
+## Validation Error Display
+
+```tsx
+import { useDropup } from '@samithahansaka/dropup';
+import { useState } from 'react';
+
+type ValidationErrorType = { file: File; errors: string[] };
+
+function ValidationErrorDisplay() {
+  const [validationErrors, setValidationErrors] = useState<ValidationErrorType[]>([]);
+
+  const { files, getDropProps, getInputProps } = useDropup({
+    accept: 'image/*',
+    maxSize: 5 * 1024 * 1024,
+    maxFiles: 3,
+
+    customRules: [
+      (file) => {
+        if (file.name.length > 50) {
+          return 'Filename too long (max 50 characters)';
+        }
+        return true;
+      },
+    ],
+
+    onValidationError: (errors) => {
+      setValidationErrors(errors);
+
+      // Clear after 5 seconds
+      setTimeout(() => setValidationErrors([]), 5000);
+    },
+  });
+
+  return (
+    <div>
+      <div {...getDropProps()} style={styles.dropzone}>
+        <input {...getInputProps()} />
+        <p>Drop up to 3 images (max 5MB each)</p>
+      </div>
+
+      {/* Validation Errors */}
+      {validationErrors.length > 0 && (
+        <div style={styles.errorContainer}>
+          <h4 style={styles.errorTitle}>Some files were rejected:</h4>
+          {validationErrors.map(({ file, errors }, index) => (
+            <div key={index} style={styles.errorItem}>
+              <strong>{file.name}</strong>
+              <ul style={styles.errorList}>
+                {errors.map((error, i) => (
+                  <li key={i}>{error}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {/* Accepted Files */}
+      {files.length > 0 && (
+        <div style={styles.acceptedFiles}>
+          <h4>Accepted files:</h4>
+          {files.map(file => (
+            <div key={file.id}>{file.name}</div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+const styles = {
+  dropzone: {
+    border: '2px dashed #ccc',
+    borderRadius: 8,
+    padding: 40,
+    textAlign: 'center' as const,
+  },
+  errorContainer: {
+    marginTop: 16,
+    padding: 16,
+    backgroundColor: '#ffebee',
+    borderRadius: 8,
+    border: '1px solid #f44336',
+  },
+  errorTitle: {
+    color: '#c62828',
+    margin: '0 0 12px',
+  },
+  errorItem: {
+    marginBottom: 8,
+  },
+  errorList: {
+    margin: '4px 0 0',
+    paddingLeft: 20,
+    color: '#c62828',
+  },
+  acceptedFiles: {
+    marginTop: 16,
+    padding: 16,
+    backgroundColor: '#e8f5e9',
+    borderRadius: 8,
+  },
+};
+```

@@ -1,0 +1,68 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.badges {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.badges img {
+  height: 20px;
+}
+
+.highlights {
+  padding: 3rem 0;
+  background: var(--ifm-background-surface-color);
+}
+
+.highlightCard {
+  padding: 2rem;
+  border-radius: 8px;
+  background: var(--ifm-background-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.highlightIcon {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  margin-bottom: 1rem;
+}
+
+.quickStart {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+}
+
+@media screen and (max-width: 996px) {
+  .quickStart .col {
+    margin-bottom: 2rem;
+  }
+}

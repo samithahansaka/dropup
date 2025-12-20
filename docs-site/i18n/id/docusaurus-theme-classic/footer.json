@@ -1,0 +1,66 @@
+{
+  "link.title.Documentation": {
+    "message": "Dokumentasi",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Modules": {
+    "message": "Modul",
+    "description": "The title of the footer links column with title=Modules in the footer"
+  },
+  "link.title.Community": {
+    "message": "Komunitas",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.More": {
+    "message": "Lainnya",
+    "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Memulai",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
+  },
+  "link.item.label.API Reference": {
+    "message": "Referensi API",
+    "description": "The label of footer link with label=API Reference linking to /docs/api/use-dropup"
+  },
+  "link.item.label.Examples": {
+    "message": "Contoh",
+    "description": "The label of footer link with label=Examples linking to /docs/examples/basic"
+  },
+  "link.item.label.Cloud Storage": {
+    "message": "Penyimpanan Cloud",
+    "description": "The label of footer link with label=Cloud Storage linking to /docs/modules/cloud"
+  },
+  "link.item.label.Image Processing": {
+    "message": "Pemrosesan Gambar",
+    "description": "The label of footer link with label=Image Processing linking to /docs/modules/image"
+  },
+  "link.item.label.TUS Protocol": {
+    "message": "Protokol TUS",
+    "description": "The label of footer link with label=TUS Protocol linking to /docs/modules/tus"
+  },
+  "link.item.label.React Native": {
+    "message": "React Native",
+    "description": "The label of footer link with label=React Native linking to /docs/modules/native"
+  },
+  "link.item.label.GitHub Issues": {
+    "message": "Masalah GitHub",
+    "description": "The label of footer link with label=GitHub Issues linking to https://github.com/samithahansaka/dropup/issues"
+  },
+  "link.item.label.GitHub Discussions": {
+    "message": "Diskusi GitHub",
+    "description": "The label of footer link with label=GitHub Discussions linking to https://github.com/samithahansaka/dropup/discussions"
+  },
+  "link.item.label.npm Package": {
+    "message": "Paket npm",
+    "description": "The label of footer link with label=npm Package linking to https://www.npmjs.com/package/@samithahansaka/dropup"
+  },
+  "link.item.label.CodeSandbox Demo": {
+    "message": "Demo CodeSandbox",
+    "description": "The label of footer link with label=CodeSandbox Demo linking to https://codesandbox.io/p/sandbox/2q74hf"
+  },
+  "copyright": {
+    "message": "Hak Cipta © 2025 Samitha Hansaka. Dibangun dengan Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

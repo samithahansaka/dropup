@@ -1,0 +1,86 @@
+{
+  "name": "docs-site",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "start:en": "docusaurus start --locale en",
+    "start:zh-Hans": "docusaurus start --locale zh-Hans",
+    "start:zh-Hant": "docusaurus start --locale zh-Hant",
+    "start:si": "docusaurus start --locale si",
+    "start:hi": "docusaurus start --locale hi",
+    "start:ta": "docusaurus start --locale ta",
+    "start:ja": "docusaurus start --locale ja",
+    "start:ko": "docusaurus start --locale ko",
+    "start:es": "docusaurus start --locale es",
+    "start:pt": "docusaurus start --locale pt",
+    "start:vi": "docusaurus start --locale vi",
+    "start:th": "docusaurus start --locale th",
+    "start:km": "docusaurus start --locale km",
+    "start:lo": "docusaurus start --locale lo",
+    "start:id": "docusaurus start --locale id",
+    "start:de": "docusaurus start --locale de",
+    "start:fr": "docusaurus start --locale fr",
+    "start:ar": "docusaurus start --locale ar",
+    "start:ru": "docusaurus start --locale ru",
+    "build": "docusaurus build",
+    "build:en": "docusaurus build --locale en",
+    "build:zh-Hans": "docusaurus build --locale zh-Hans",
+    "build:zh-Hant": "docusaurus build --locale zh-Hant",
+    "build:si": "docusaurus build --locale si",
+    "build:hi": "docusaurus build --locale hi",
+    "build:ta": "docusaurus build --locale ta",
+    "build:ja": "docusaurus build --locale ja",
+    "build:ko": "docusaurus build --locale ko",
+    "build:es": "docusaurus build --locale es",
+    "build:pt": "docusaurus build --locale pt",
+    "build:vi": "docusaurus build --locale vi",
+    "build:th": "docusaurus build --locale th",
+    "build:km": "docusaurus build --locale km",
+    "build:lo": "docusaurus build --locale lo",
+    "build:id": "docusaurus build --locale id",
+    "build:de": "docusaurus build --locale de",
+    "build:fr": "docusaurus build --locale fr",
+    "build:ar": "docusaurus build --locale ar",
+    "build:ru": "docusaurus build --locale ru",
+    "swizzle": "docusaurus swizzle",
+    "deploy": "docusaurus deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "serve:all": "npm run build && npm run serve",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.9.2",
+    "@docusaurus/preset-classic": "3.9.2",
+    "@mdx-js/react": "^3.0.0",
+    "clsx": "^2.0.0",
+    "prism-react-renderer": "^2.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "3.9.2",
+    "@docusaurus/tsconfig": "3.9.2",
+    "@docusaurus/types": "3.9.2",
+    "typescript": "~5.6.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 3 chrome version",
+      "last 3 firefox version",
+      "last 5 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0"
+  }
+}

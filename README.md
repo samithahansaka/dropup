@@ -8,7 +8,7 @@
 
 A lightweight, headless React file upload library with progress tracking, chunked uploads, and cloud storage support.
 
-**[Live Demo on CodeSandbox](https://codesandbox.io/p/sandbox/2q74hf)**
+**[Documentation](https://samithahansaka.github.io/dropup/)** | **[Live Demo](https://codesandbox.io/p/sandbox/2q74hf)**
 
 ## Features
 
