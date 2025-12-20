@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "មានកំហុសកើតឡើង",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "ប័ណ្ណសារ",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "ប័ណ្ណសារ",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "ត្រឡប់ទៅកំពូល",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "រុករកបញ្ជីអត្ថបទប្លក់",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "អត្ថបទថ្មីៗ",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "អត្ថបទចាស់ៗ",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "រុករកអត្ថបទប្លក់",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "អត្ថបទថ្មី",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "អត្ថបទចាស់",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "មើលស្លាកទាំងអស់",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "របៀបប្រព័ន្ធ",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "របៀបភ្លឺ",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "របៀបងងឹត",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ប្តូររបៀបងងឹត (បច្ចុប្បន្ន {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "រុករកផ្លូវទំព័រ",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} ធាតុ",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ទំព័រឯកសារ",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "មុន",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "បន្ទាប់",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} ឯកសារ",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} ដែលមានស្លាក \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "នេះគឺជាឯកសារសម្រាប់កំណែ {versionLabel} របស់ {siteTitle} ដែលមិនទាន់បានចេញផ្សាយ។",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "នេះគឺជាឯកសារសម្រាប់កំណែ {versionLabel} របស់ {siteTitle} ដែលលែងត្រូវបានគាំទ្រ",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "សម្រាប់ឯកសារចុងក្រោយបំផុត សូមមើល {latestVersionLink} ({versionLabel})",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "កំណែចុងក្រោយបំផុត",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "កំណែ៖ {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "កែសម្រួលទំព័រនេះ",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "នៅថ្ងៃ {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "ដោយ {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "ការធ្វើបច្ចុប្បន្នភាពចុងក្រោយ {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "តំណភ្ជាប់ផ្ទាល់ទៅ {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "រកមិនឃើញទំព័រ",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "កំណែផ្សេងទៀត",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ស្លាក៖",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "បិទ",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "ប្រយ័ត្ន",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "គ្រោះថ្នាក់",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "ព័ត៌មាន",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "កំណត់ចំណាំ",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "ដំបូន្មាន",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "ការព្រមាន",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "រុករកអត្ថបទថ្មីៗ",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "បើកប្រភេទ '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "បិទប្រភេទ '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(បើកនៅក្នុងផ្ទាំងថ្មី)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "ការរុករក",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "យើងរកមិនឃើញអ្វីដែលអ្នកកំពុងស្វែងរក",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "សូមទាក់ទងម្ចាស់វេបសាយដែលបានយោងអ្នកមកកាន់តំណនេះ ដើម្បីប្រាប់ពួកគេថាតំណនេះខូច",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "ភាសាផ្សេងទៀត",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "នៅក្នុងទំព័រនេះ",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "អាន {readingTime} នាទី",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "អានបន្ថែម",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "អានបន្ថែមអំពី {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ទំព័រដើម",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "លាក់របារចំហៀង",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "លាក់របារចំហៀង",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "របារចំហៀងឯកសារ",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "ចម្លង",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "បានចម្លងរួច",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "ចម្លងកូដទៅក្ដារតម្បៀតខ្ទាស់",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "បើកការរុំអក្សរ",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "បិទរបាររុករក",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← ត្រឡប់ទៅម៉ឺនុយមេ",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "បើករបាររុករក",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ពង្រីកម៉ឺនុយធ្លាក់ចុះ",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "បិទម៉ឺនុយធ្លាក់ចុះ",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "បង្ហាញរបារចំហៀង",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "បង្ហាញរបារចំហៀង",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} អត្ថបទ",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} ដែលមានស្លាក \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "បញ្ជីអ្នកនិពន្ធ",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "មើលអ្នកនិពន្ធទាំងអស់",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "គ្មានអត្ថបទសម្រាប់អ្នកនិពន្ធនេះនៅឡើយទេ។",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "ទំព័រមិនបានចុះបញ្ជី",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "ទំព័រនេះមិនបានចុះបញ្ជីទេ។ វានឹងមិនត្រូវបានដាក់លិបិក្រមដោយម៉ាស៊ីនស្វែងរកទេ ហើយមានតែអ្នកប្រើប្រាស់ដែលមានតំណផ្ទាល់ទេដែលអាចចូលដំណើរការបាន។",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ទំព័រព្រាង",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "ទំព័រនេះជាព្រាង។ វានឹងបង្ហាញតែនៅក្នុងបរិយាកាសអភិវឌ្ឍន៍ប៉ុណ្ណោះ ហើយនឹងមិនត្រូវបានរួមបញ្ចូលក្នុងការផលិតទេ។",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "ព្យាយាមម្តងទៀត",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "រំលងទៅមាតិកាមេ",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ស្លាក",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "បណ្ណាល័យ React ដែលស្រាលនិងគ្មានចំណុចប្រទាក់សម្រាប់ការផ្ទុកឯកសារឡើង",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "ចាប់ផ្តើម",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "ការបង្ហាញផ្ទាល់",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "ការចាប់ផ្តើមរហ័ស",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "១. ការដំឡើង",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "២. ការប្រើប្រាស់",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "ស្រាលទម្ងន់",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "កញ្ចប់ស្នូលតូចជាង 10KB ដែលបានបង្ហាប់។ អាចបំបែកបានសម្រាប់ទំហំល្អបំផុត។",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "សរសេរជាមួយ TypeScript ជាមួយនឹងការកំណត់ប្រភេទពេញលេញ។",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "គ្មានភាពអាស្រ័យ",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "គ្មានភាពអាស្រ័យពេលដំណើរការ។ តម្រូវតែ React ជាភាពអាស្រ័យកម្រិតដូចគ្នាប៉ុណ្ណោះ។",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "លក្ខណៈពិសេស",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "ការរចនាគ្មានចំណុចប្រទាក់",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "គ្មានសមាសភាគចំណុចប្រទាក់ដែលបានបង្កើតទុក។ អ្នកមានការគ្រប់គ្រងពេញលេញលើរូបរាងនិងការស្ទាបអារម្មណ៍។ បង្កើតបទពិសោធន៍ការផ្ទុកឡើងដែលអ្នកចង់បានពិតប្រាកដ។",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "អូស និងទម្លាក់",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "ការជ្រើសរើសឯកសារដោយវិចារណញាណដោយការអូសនិងទម្លាក់ ជាមួយនឹងមតិកែលម្អដោយមើលឃើញសម្រាប់ប្រភេទឯកសារត្រឹមត្រូវនិងមិនត្រឹមត្រូវក្នុងអំឡុងពេលអូស។",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "វឌ្ឍនភាពការផ្ទុកឡើង",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "តាមដានវឌ្ឍនភាពតាមពេលវេលាជាក់ស្តែងសម្រាប់ឯកសារនីមួយៗនិងវឌ្ឍនភាពសរុបនៃការផ្ទុកឡើង។ បង្កើតរបារវឌ្ឍនភាពដ៏ស្រស់ស្អាត។",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "ការផ្ទៀងផ្ទាត់ឯកសារ",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "ការផ្ទៀងផ្ទាត់ប្រភេទឯកសារ ទំហំ និងវិមាត្រដែលបានបង្កើតទុក។ បន្ថែមច្បាប់ផ្ទៀងផ្ទាត់ផ្ទាល់ខ្លួនសម្រាប់តម្រូវការពិសេសរបស់អ្នក។",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "ការផ្ទុកលើពពក",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "ផ្ទុកឡើងដោយផ្ទាល់ទៅ S3, Google Cloud Storage, Azure Blob និងច្រើនទៀតដោយប្រើ URL ដែលបានចុះហត្ថលេខាមុន។ មិនចាំបាច់មានម៉ាស៊ីនមេប្រូកស៊ីទេ។",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "ការផ្ទុកឡើងជាបំណែក",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "បំបែកឯកសារធំៗទៅជាបំណែកសម្រាប់ការផ្ទុកឡើងប្រកបដោយភាពជឿជាក់។ ការគាំទ្រសម្រាប់ការផ្ទុកឡើងដែលអាចបន្តបានជាមួយពិធីការ tus។",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "ការដំណើរការរូបភាព",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "បង្ហាប់ ផ្លាស់ប្តូរទំហំ និងច្រឹបរូបភាពមុនពេលផ្ទុកឡើង។ ជួសជុលបញ្ហាទិសដៅ EXIF ដោយស្វ័យប្រវត្តិ។",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "ដំណើរការក្នុង React Native ជាមួយនឹងអាដាប់ទ័រដើម។ ចំណុចប្រទាក់ API ដូចគ្នាសម្រាប់កម្មវិធីគេហទំព័រនិងទូរសព្ទ។",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "សុវត្ថិភាពសម្រាប់ SSR",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "ដំណើរការដោយរលូនជាមួយ Next.js, Remix និងក្របខ័ណ្ឌ SSR ផ្សេងទៀត។ គ្មានបញ្ហាក្នុងការធ្វើជលាតប្រាស។",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "ការផ្ទុកឯកសារឡើង React គ្មានចំណុចប្រទាក់",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "ទំពក់ React ដែលស្រាលនិងគ្មានចំណុចប្រទាក់សម្រាប់ការផ្ទុកឯកសារឡើងជាមួយនឹងការអូសនិងទម្លាក់ ការតាមដានវឌ្ឍនភាព ការផ្ទុកឡើងជាបំណែក និងការគាំទ្រការផ្ទុកលើពពក។",
+    "description": "The meta description for the homepage"
+  }
+}

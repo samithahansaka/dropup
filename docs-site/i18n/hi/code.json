@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "एक त्रुटि हुई",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "संग्रह",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "संग्रह",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "शीर्ष पर वापस जाएं",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ब्लॉग पोस्ट सूची नेविगेशन",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "नई प्रविष्टियाँ",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "पुरानी प्रविष्टियाँ",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ब्लॉग पोस्ट नेविगेशन",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "नई पोस्ट",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "पुरानी पोस्ट",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "सभी टैग देखें",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "सिस्टम मोड",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "लाइट मोड",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "डार्क मोड",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "डार्क मोड टॉगल करें (वर्तमान में {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "ब्रेडक्रंब",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} आइटम",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "डॉक्स पेज नेविगेशन",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "पिछला",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "अगला",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} दस्तावेज़",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "\"{tagName}\" टैग के साथ {nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "यह {siteTitle} के अप्रकाशित संस्करण {versionLabel} का दस्तावेज़ है।",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "यह {siteTitle} के संस्करण {versionLabel} का दस्तावेज़ है जिसे अब बनाए नहीं रखा जाता है।",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "नवीनतम दस्तावेज़ के लिए, {latestVersionLink} ({versionLabel}) देखें।",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "नवीनतम संस्करण",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "संस्करण: {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "यह पेज संपादित करें",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "{date} को",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "{user} द्वारा",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "अंतिम अपडेट {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} का सीधा लिंक",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "पेज नहीं मिला",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "संस्करण",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "टैग:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "बंद करें",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "सावधानी",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "खतरा",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "जानकारी",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "नोट",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "सुझाव",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "चेतावनी",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "हाल की ब्लॉग पोस्ट नेविगेशन",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "साइडबार श्रेणी '{label}' विस्तारित करें",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "साइडबार श्रेणी '{label}' संकुचित करें",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नई विंडो में खुलता है)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य नेविगेशन",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "हम वह नहीं ढूंढ सके जो आप खोज रहे थे।",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "कृपया उस साइट के मालिक से संपर्क करें जिसने आपको मूल URL से जोड़ा और उन्हें बताएं कि उनका लिंक टूटा हुआ है।",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "भाषाएं",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "इस पेज पर",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} मिनट पढ़ें",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "और पढ़ें",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} के बारे में और पढ़ें",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "होम पेज",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "साइडबार छिपाएं",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "साइडबार छिपाएं",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "डॉक्स साइडबार",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "कॉपी करें",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "कॉपी हो गया",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "कोड को क्लिपबोर्ड पर कॉपी करें",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "वर्ड रैप टॉगल करें",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बार बंद करें",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← मुख्य मेनू पर वापस जाएं",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बार टॉगल करें",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ड्रॉपडाउन मेनू विस्तारित करें",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ड्रॉपडाउन मेनू संकुचित करें",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "साइडबार विस्तारित करें",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "साइडबार विस्तारित करें",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} पोस्ट",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" टैग के साथ {nPosts}",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "लेखक",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "सभी लेखक देखें",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "इस लेखक की कोई पोस्ट नहीं है।",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "असूचीबद्ध पेज",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "यह पेज असूचीबद्ध है। सर्च इंजन इसे इंडेक्स नहीं करेंगे, और केवल सीधे लिंक वाले उपयोगकर्ता ही इसे एक्सेस कर सकते हैं।",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ड्राफ्ट पेज",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "यह पेज एक ड्राफ्ट है। यह केवल विकास में दिखाई देगा और उत्पादन बिल्ड में शामिल नहीं होगा।",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "पुनः प्रयास करें",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "मुख्य सामग्री पर जाएं",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "टैग",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "एक हल्का, हेडलेस React लाइब्रेरी फाइल अपलोड के लिए",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "शुरू करें",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "लाइव डेमो",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "त्वरित शुरुआत",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "1. इंस्टॉल करें",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "2. उपयोग करें",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "हल्का",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "कोर पैकेज gzipped में 10KB से कम। इष्टतम आकार के लिए ट्री-शेकेबल।",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "व्यापक टाइप परिभाषाओं के साथ TypeScript में लिखा गया।",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "शून्य निर्भरताएं",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "कोई रनटाइम निर्भरता नहीं। केवल React को पीयर निर्भरता के रूप में आवश्यक है।",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "विशेषताएं",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "हेडलेस डिज़ाइन",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "कोई बिल्ट-इन UI कंपोनेंट नहीं। आपका लुक और फील पर पूर्ण नियंत्रण है। वह अपलोड अनुभव बनाएं जो आप चाहते हैं।",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "ड्रैग और ड्रॉप",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "ड्रैग करते समय मान्य और अमान्य फाइल प्रकारों के लिए दृश्य फीडबैक के साथ सहज ड्रैग और ड्रॉप फाइल चयन।",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "अपलोड प्रगति",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "व्यक्तिगत फाइलों और समग्र अपलोड प्रगति के लिए रीयल-टाइम प्रगति ट्रैकिंग। सुंदर प्रगति संकेतक बनाएं।",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "फाइल सत्यापन",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "फाइल प्रकार, आकार और आयामों के लिए बिल्ट-इन सत्यापन। अपनी विशिष्ट आवश्यकताओं के लिए कस्टम सत्यापन नियम जोड़ें।",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "क्लाउड स्टोरेज",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "प्रीसाइन्ड URLs का उपयोग करके S3, Google Cloud Storage, Azure Blob और अधिक में सीधे अपलोड करें। कोई सर्वर प्रॉक्सी की आवश्यकता नहीं।",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "खंडित अपलोड",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "विश्वसनीय अपलोड के लिए बड़ी फाइलों को टुकड़ों में विभाजित करें। tus प्रोटोकॉल के साथ पुनः शुरू करने योग्य अपलोड के लिए समर्थन।",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "छवि प्रसंस्करण",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "अपलोड से पहले छवियों को संपीड़ित, आकार बदलें और क्रॉप करें। EXIF ओरिएंटेशन समस्याओं को स्वचालित रूप से ठीक करें।",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "नेटिव एडाप्टर के साथ React Native में काम करता है। वेब और मोबाइल ऐप्स के लिए समान API।",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "SSR सुरक्षित",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "Next.js, Remix और अन्य SSR फ्रेमवर्क के साथ सहज रूप से काम करता है। कोई हाइड्रेशन समस्या नहीं।",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "हेडलेस React फाइल अपलोड",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "ड्रैग और ड्रॉप, प्रगति ट्रैकिंग, खंडित अपलोड और क्लाउड स्टोरेज समर्थन के साथ फाइल अपलोड के लिए हल्का, हेडलेस React हुक।",
+    "description": "The meta description for the homepage"
+  }
+}

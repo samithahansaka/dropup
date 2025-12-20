@@ -1,0 +1,66 @@
+{
+  "link.title.Documentation": {
+    "message": "ஆவணப்படுத்தல்",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Modules": {
+    "message": "தொகுதிகள்",
+    "description": "The title of the footer links column with title=Modules in the footer"
+  },
+  "link.title.Community": {
+    "message": "சமூகம்",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.More": {
+    "message": "மேலும்",
+    "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "தொடக்கம்",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
+  },
+  "link.item.label.API Reference": {
+    "message": "API குறிப்பு",
+    "description": "The label of footer link with label=API Reference linking to /docs/api/use-dropup"
+  },
+  "link.item.label.Examples": {
+    "message": "உதாரணங்கள்",
+    "description": "The label of footer link with label=Examples linking to /docs/examples/basic"
+  },
+  "link.item.label.Cloud Storage": {
+    "message": "கிளவுட் சேமிப்பு",
+    "description": "The label of footer link with label=Cloud Storage linking to /docs/modules/cloud"
+  },
+  "link.item.label.Image Processing": {
+    "message": "படச் செயலாக்கம்",
+    "description": "The label of footer link with label=Image Processing linking to /docs/modules/image"
+  },
+  "link.item.label.TUS Protocol": {
+    "message": "TUS நெறிமுறை",
+    "description": "The label of footer link with label=TUS Protocol linking to /docs/modules/tus"
+  },
+  "link.item.label.React Native": {
+    "message": "React Native",
+    "description": "The label of footer link with label=React Native linking to /docs/modules/native"
+  },
+  "link.item.label.GitHub Issues": {
+    "message": "GitHub சிக்கல்கள்",
+    "description": "The label of footer link with label=GitHub Issues linking to https://github.com/samithahansaka/dropup/issues"
+  },
+  "link.item.label.GitHub Discussions": {
+    "message": "GitHub விவாதங்கள்",
+    "description": "The label of footer link with label=GitHub Discussions linking to https://github.com/samithahansaka/dropup/discussions"
+  },
+  "link.item.label.npm Package": {
+    "message": "npm தொகுப்பு",
+    "description": "The label of footer link with label=npm Package linking to https://www.npmjs.com/package/@samithahansaka/dropup"
+  },
+  "link.item.label.CodeSandbox Demo": {
+    "message": "CodeSandbox செயல்முறை",
+    "description": "The label of footer link with label=CodeSandbox Demo linking to https://codesandbox.io/p/sandbox/2q74hf"
+  },
+  "copyright": {
+    "message": "பதிப்புரிமை © 2025 Samitha Widanage. Docusaurus மூலம் கட்டப்பட்டது.",
+    "description": "The footer copyright"
+  }
+}

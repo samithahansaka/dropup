@@ -1,0 +1,66 @@
+{
+  "link.title.Documentation": {
+    "message": "Tài liệu",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Modules": {
+    "message": "Mô-đun",
+    "description": "The title of the footer links column with title=Modules in the footer"
+  },
+  "link.title.Community": {
+    "message": "Cộng đồng",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.More": {
+    "message": "Thêm",
+    "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Bắt đầu",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
+  },
+  "link.item.label.API Reference": {
+    "message": "Tham khảo API",
+    "description": "The label of footer link with label=API Reference linking to /docs/api/use-dropup"
+  },
+  "link.item.label.Examples": {
+    "message": "Ví dụ",
+    "description": "The label of footer link with label=Examples linking to /docs/examples/basic"
+  },
+  "link.item.label.Cloud Storage": {
+    "message": "Lưu trữ đám mây",
+    "description": "The label of footer link with label=Cloud Storage linking to /docs/modules/cloud"
+  },
+  "link.item.label.Image Processing": {
+    "message": "Xử lý hình ảnh",
+    "description": "The label of footer link with label=Image Processing linking to /docs/modules/image"
+  },
+  "link.item.label.TUS Protocol": {
+    "message": "Giao thức TUS",
+    "description": "The label of footer link with label=TUS Protocol linking to /docs/modules/tus"
+  },
+  "link.item.label.React Native": {
+    "message": "React Native",
+    "description": "The label of footer link with label=React Native linking to /docs/modules/native"
+  },
+  "link.item.label.GitHub Issues": {
+    "message": "Vấn đề GitHub",
+    "description": "The label of footer link with label=GitHub Issues linking to https://github.com/samithahansaka/dropup/issues"
+  },
+  "link.item.label.GitHub Discussions": {
+    "message": "Thảo luận GitHub",
+    "description": "The label of footer link with label=GitHub Discussions linking to https://github.com/samithahansaka/dropup/discussions"
+  },
+  "link.item.label.npm Package": {
+    "message": "Gói npm",
+    "description": "The label of footer link with label=npm Package linking to https://www.npmjs.com/package/@samithahansaka/dropup"
+  },
+  "link.item.label.CodeSandbox Demo": {
+    "message": "Demo CodeSandbox",
+    "description": "The label of footer link with label=CodeSandbox Demo linking to https://codesandbox.io/p/sandbox/2q74hf"
+  },
+  "copyright": {
+    "message": "Bản quyền © 2025 Samitha Widanage. Được xây dựng với Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "link.title.Documentation": {
+    "message": "文档",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Modules": {
+    "message": "模块",
+    "description": "The title of the footer links column with title=Modules in the footer"
+  },
+  "link.title.Community": {
+    "message": "社区",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.More": {
+    "message": "更多",
+    "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "入门指南",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
+  },
+  "link.item.label.API Reference": {
+    "message": "API 参考",
+    "description": "The label of footer link with label=API Reference linking to /docs/api/use-dropup"
+  },
+  "link.item.label.Examples": {
+    "message": "示例",
+    "description": "The label of footer link with label=Examples linking to /docs/examples/basic"
+  },
+  "link.item.label.Cloud Storage": {
+    "message": "云存储",
+    "description": "The label of footer link with label=Cloud Storage linking to /docs/modules/cloud"
+  },
+  "link.item.label.Image Processing": {
+    "message": "图像处理",
+    "description": "The label of footer link with label=Image Processing linking to /docs/modules/image"
+  },
+  "link.item.label.TUS Protocol": {
+    "message": "TUS 协议",
+    "description": "The label of footer link with label=TUS Protocol linking to /docs/modules/tus"
+  },
+  "link.item.label.React Native": {
+    "message": "React Native",
+    "description": "The label of footer link with label=React Native linking to /docs/modules/native"
+  },
+  "link.item.label.GitHub Issues": {
+    "message": "GitHub 问题",
+    "description": "The label of footer link with label=GitHub Issues linking to https://github.com/samithahansaka/dropup/issues"
+  },
+  "link.item.label.GitHub Discussions": {
+    "message": "GitHub 讨论",
+    "description": "The label of footer link with label=GitHub Discussions linking to https://github.com/samithahansaka/dropup/discussions"
+  },
+  "link.item.label.npm Package": {
+    "message": "npm 包",
+    "description": "The label of footer link with label=npm Package linking to https://www.npmjs.com/package/@samithahansaka/dropup"
+  },
+  "link.item.label.CodeSandbox Demo": {
+    "message": "CodeSandbox 演示",
+    "description": "The label of footer link with label=CodeSandbox Demo linking to https://codesandbox.io/p/sandbox/2q74hf"
+  },
+  "copyright": {
+    "message": "版权所有 © 2025 Samitha Widanage。使用 Docusaurus 构建。",
+    "description": "The footer copyright"
+  }
+}

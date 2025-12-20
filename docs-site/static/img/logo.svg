@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dropGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5c9cf5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3578e5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Droplet shape -->
+  <path d="M100 10 C100 10 40 80 40 120 C40 160 65 190 100 190 C135 190 160 160 160 120 C160 80 100 10 100 10 Z"
+        fill="url(#dropGradient)"/>
+  <!-- Upload arrow -->
+  <g fill="#ffffff">
+    <!-- Arrow head -->
+    <path d="M100 70 L130 110 L115 110 L115 150 L85 150 L85 110 L70 110 Z"/>
+  </g>
+</svg>

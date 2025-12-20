@@ -1,0 +1,461 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "මෙම පිටුවේ දෝෂයක් ඇතිවිය",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "ලේඛනාගාරය",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "ලේඛනාගාරය",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "ඉහළට ආපසු යන්න",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "බ්ලොග් ලැයිස්තු පිටු සැරිසැරීම",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "අලුත් සටහන්",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "පැරණි සටහන්",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "බ්ලොග් සටහන් සැරිසැරීම",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "අලුත් සටහන",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "පැරණි සටහන",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "සියලු ටැග් බලන්න",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "පද්ධති ප්‍රකාරය",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ආලෝක ප්‍රකාරය",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "අඳුරු ප්‍රකාරය",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "අඳුරු ප්‍රකාරය මාරු කරන්න (දැනට {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "මාර්ග සටහන",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "අයිතම {count}ක්",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ලේඛන පිටු",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "පෙර",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "ඊළඟ",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "ලේඛන {count}ක්",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "\"{tagName}\" ටැග් සහිත {nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "මෙය {siteTitle} {versionLabel} අනුවාදයේ නිකුත් නොකළ ලේඛනයයි.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "මෙය {siteTitle} {versionLabel} අනුවාදයේ ලේඛනයයි, එය තවදුරටත් නඩත්තු නොකරයි.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "නවතම ලේඛන සඳහා, {latestVersionLink} ({versionLabel}) බලන්න.",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "නවතම අනුවාදය",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "අනුවාදය: {versionLabel}"
+  },
+  "theme.common.editThisPage": {
+    "message": "මෙම පිටුව සංස්කරණය කරන්න",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "{date} දින",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "{user} විසින්",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "අවසන් යාවත්කාලීනය {atDate} {byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} වෙත සෘජු සබැඳිය",
+    "description": "Title for link to heading"
+  },
+  "theme.NotFound.title": {
+    "message": "පිටුව හමු නොවීය",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "අනෙකුත් අනුවාද",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ටැග්:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "වසන්න",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "අවධානයට",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "අනතුර",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "තොරතුරු",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "සටහන",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "උපදෙස්",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "අවවාදය",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "මෑත බ්ලොග් සටහන් සැරිසැරීම",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "'{label}' කාණ්ඩය විහිදන්න",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "'{label}' කාණ්ඩය හකුළන්න",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(නව ටැබයක විවෘත වේ)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "සැරිසැරීම",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "ඔබ සොයන දේ සොයාගත නොහැකි විය.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "කරුණාකර ඔබව මෙම URL වෙත යොමු කළ වෙබ් අඩවියේ හිමිකරු සම්බන්ධ කර ගෙන ඔවුන්ගේ සබැඳිය බිඳී ඇති බව දන්වන්න.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "අනෙකුත් භාෂා",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "මෙම පිටුවේ",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "විනාඩි {readingTime}ක කියවීම",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "තවත් කියවන්න",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} ගැන තවත් කියවන්න",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "මුල් පිටුව",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "පැති තීරුව සඟවන්න",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "පැති තීරුව සඟවන්න",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ලේඛන පැති තීරුව",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "පිටපත් කරන්න",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "පිටපත් කළා",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "කේතය පසුරු පුවරුවට පිටපත් කරන්න",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "වචන ඔතන්න ටොගල් කරන්න",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "සැරිසැරීම් තීරුව වසන්න",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← ප්‍රධාන මෙනුවට ආපසු",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "සැරිසැරීම් තීරුව විවෘත කරන්න",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "පහත වැටෙන මෙනුව විහිදන්න",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "පහත වැටෙන මෙනුව හකුළන්න",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "පැති තීරුව පෙන්වන්න",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "පැති තීරුව පෙන්වන්න",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "සටහන් {count}ක්",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" ටැග් සහිත {nPosts}",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "ලේඛකයින්",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "සියලු ලේඛකයින් බලන්න",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "මෙම ලේඛකයා තවම කිසිදු සටහනක් ලියා නැත.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "ලැයිස්තුගත නොකළ පිටුව",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "මෙම පිටුව ලැයිස්තුගත කර නැත. සෙවුම් යන්ත්‍ර එය සුචිගත නොකරනු ඇති අතර සෘජු සබැඳියක් ඇති පරිශීලකයින්ට පමණක් එයට ප්‍රවේශ විය හැක.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "කෙටුම්පත් පිටුව",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "මෙම පිටුව කෙටුම්පතකි. එය dev හි පමණක් දෘශ්‍යමාන වන අතර නිෂ්පාදන ගොඩනැගීමෙන් බැහැර කෙරේ.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "නැවත උත්සාහ කරන්න",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "ප්‍රධාන අන්තර්ගතයට පනින්න",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ටැග්",
+    "description": "The title of the tag list page"
+  },
+  "homepage.tagline": {
+    "message": "සැහැල්ලු, headless React ගොනු උඩුගත කිරීමේ පුස්තකාලය",
+    "description": "The tagline on the homepage"
+  },
+  "homepage.getStarted": {
+    "message": "ආරම්භ කරන්න",
+    "description": "Get Started button on homepage"
+  },
+  "homepage.liveDemo": {
+    "message": "සජීවී නිරූපණය",
+    "description": "Live Demo button on homepage"
+  },
+  "homepage.quickStart": {
+    "message": "ඉක්මන් ආරම්භය",
+    "description": "Quick Start section heading"
+  },
+  "homepage.install": {
+    "message": "1. ස්ථාපනය",
+    "description": "Install step heading"
+  },
+  "homepage.use": {
+    "message": "2. භාවිතය",
+    "description": "Use step heading"
+  },
+  "homepage.highlight.lightweight.title": {
+    "message": "සැහැල්ලු",
+    "description": "Lightweight highlight title"
+  },
+  "homepage.highlight.lightweight.description": {
+    "message": "මූලික බණ්ඩලය gzip කළ විට 10KB ට අඩුයි. ප්‍රශස්ත ප්‍රමාණය සඳහා Tree-shakeable.",
+    "description": "Lightweight highlight description"
+  },
+  "homepage.highlight.typescript.title": {
+    "message": "TypeScript",
+    "description": "TypeScript highlight title"
+  },
+  "homepage.highlight.typescript.description": {
+    "message": "සම්පූර්ණ වර්ග නිර්වචන සහිතව TypeScript වලින් ලියා ඇත.",
+    "description": "TypeScript highlight description"
+  },
+  "homepage.highlight.zeroDeps.title": {
+    "message": "පරායත්තතා නැත",
+    "description": "Zero Dependencies highlight title"
+  },
+  "homepage.highlight.zeroDeps.description": {
+    "message": "ධාවන කාල පරායත්තතා නැත. peer dependency ලෙස React පමණක් අවශ්‍යයි.",
+    "description": "Zero Dependencies highlight description"
+  },
+  "homepage.features": {
+    "message": "විශේෂාංග",
+    "description": "Features section heading"
+  },
+  "homepage.feature.headless.title": {
+    "message": "Headless නිර්මාණය",
+    "description": "Feature title: Headless Design"
+  },
+  "homepage.feature.headless.description": {
+    "message": "ගොඩනඟන ලද UI සංරචක නැත. පෙනුම සහ හැඟීම පිළිබඳ ඔබට සම්පූර්ණ පාලනය ඇත. ඔබට අවශ්‍ය හරියටම උඩුගත කිරීමේ අත්දැකීම ගොඩනඟන්න.",
+    "description": "Feature description: Headless Design"
+  },
+  "homepage.feature.dragDrop.title": {
+    "message": "ඇදගෙන දමන්න",
+    "description": "Feature title: Drag & Drop"
+  },
+  "homepage.feature.dragDrop.description": {
+    "message": "ඇදීමේදී වලංගු සහ අවලංගු ගොනු වර්ග සඳහා දෘශ්‍ය ප්‍රතිපෝෂණ සහිත බුද්ධිමත් ඇදගෙන-දැමීමේ ගොනු තේරීම.",
+    "description": "Feature description: Drag & Drop"
+  },
+  "homepage.feature.uploadProgress.title": {
+    "message": "උඩුගත ප්‍රගතිය",
+    "description": "Feature title: Upload Progress"
+  },
+  "homepage.feature.uploadProgress.description": {
+    "message": "තනි ගොනු සහ සමස්ත උඩුගත ප්‍රගතිය සඳහා තත්‍ය කාලීන ප්‍රගති ලුහුබැඳීම. ලස්සන ප්‍රගති දර්ශක ගොඩනඟන්න.",
+    "description": "Feature description: Upload Progress"
+  },
+  "homepage.feature.validation.title": {
+    "message": "ගොනු වලංගුකරණය",
+    "description": "Feature title: File Validation"
+  },
+  "homepage.feature.validation.description": {
+    "message": "ගොනු වර්ග, ප්‍රමාණ සහ මාන සඳහා ගොඩනඟන ලද වලංගුකරණය. ඔබේ විශේෂිත අවශ්‍යතා සඳහා අභිරුචි වලංගුකරණ නීති එක් කරන්න.",
+    "description": "Feature description: File Validation"
+  },
+  "homepage.feature.cloudStorage.title": {
+    "message": "වලාකුළු ගබඩාව",
+    "description": "Feature title: Cloud Storage"
+  },
+  "homepage.feature.cloudStorage.description": {
+    "message": "පෙර අත්සන් කළ URL භාවිතා කරමින් S3, Google Cloud Storage, Azure Blob සහ තවත් බොහෝ දේ වෙත කෙලින්ම උඩුගත කරන්න. සේවාදායක proxy අවශ්‍ය නැත.",
+    "description": "Feature description: Cloud Storage"
+  },
+  "homepage.feature.chunkedUploads.title": {
+    "message": "ඛණ්ඩගත උඩුගත කිරීම්",
+    "description": "Feature title: Chunked Uploads"
+  },
+  "homepage.feature.chunkedUploads.description": {
+    "message": "විශ්වාසනීය උඩුගත කිරීම් සඳහා විශාල ගොනු කොටස් වලට බෙදන්න. tus ප්‍රොටොකෝලය සමඟ නැවත ආරම්භ කළ හැකි උඩුගත කිරීම් සඳහා සහාය.",
+    "description": "Feature description: Chunked Uploads"
+  },
+  "homepage.feature.imageProcessing.title": {
+    "message": "රූප සැකසීම",
+    "description": "Feature title: Image Processing"
+  },
+  "homepage.feature.imageProcessing.description": {
+    "message": "උඩුගත කිරීමට පෙර රූප සම්පීඩනය, ප්‍රමාණය වෙනස් කිරීම සහ කැපීම. EXIF දිශානතිය ගැටළු ස්වයංක්‍රීයව නිවැරදි කරන්න.",
+    "description": "Feature description: Image Processing"
+  },
+  "homepage.feature.reactNative.title": {
+    "message": "React Native",
+    "description": "Feature title: React Native"
+  },
+  "homepage.feature.reactNative.description": {
+    "message": "native adapter සමඟ React Native හි ක්‍රියා කරයි. වෙබ් සහ ජංගම යෙදුම් සඳහා එකම API.",
+    "description": "Feature description: React Native"
+  },
+  "homepage.feature.ssrSafe.title": {
+    "message": "SSR ආරක්ෂිත",
+    "description": "Feature title: SSR Safe"
+  },
+  "homepage.feature.ssrSafe.description": {
+    "message": "Next.js, Remix සහ අනෙකුත් SSR රාමු සමඟ සුමටව ක්‍රියා කරයි. hydration ගැටළු නැත.",
+    "description": "Feature description: SSR Safe"
+  },
+  "homepage.title": {
+    "message": "Headless React ගොනු උඩුගත කිරීම",
+    "description": "The page title for the homepage"
+  },
+  "homepage.description": {
+    "message": "ඇදගෙන-දැමීම, ප්‍රගති ලුහුබැඳීම, ඛණ්ඩගත උඩුගත කිරීම් සහ වලාකුළු ගබඩා සහාය සහිත ගොනු උඩුගත කිරීම් සඳහා සැහැල්ලු, headless React hook.",
+    "description": "The meta description for the homepage"
+  }
+}
